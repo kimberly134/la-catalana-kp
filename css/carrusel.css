@@ -1,0 +1,67 @@
+.carrusel-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin: 20px 0;
+}
+
+.carrusel {
+  display: flex;
+  flex-wrap: nowrap;          /* una sola fila */
+  transition: transform 0.5s ease;  /* animación suave */
+}
+
+.producto {
+  flex: 0 0 220px;            /* ancho fijo */
+  margin-right: 20px;
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: none;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.flecha.izquierda {
+  left: 10px;
+}
+
+.flecha.derecha {
+  right: 10px;
+}
+@media (max-width: 1024px) {
+  .producto {
+    flex: 0 0 180px;
+  }
+  .producto img {
+    height: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .producto {
+    flex: 0 0 150px;
+    margin-right: 10px;
+  }
+  .producto img {
+    height: 100px;
+  }
+}

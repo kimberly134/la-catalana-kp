@@ -1,0 +1,137 @@
+#lista-productos {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.producto {
+  background: #fff;
+  width: 250px;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.producto h3 {
+  margin: 10px 0;
+}
+
+.producto p {
+  font-size: 0.9rem;
+}
+
+.producto button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #6b3e2e;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.producto button:hover {
+  background: #4b2e2e;
+}
+#carrusel-admin,
+#cards-fijas {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.producto {
+  background: #fff;
+  width: 250px;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.producto h3 {
+  margin: 10px 0;
+}
+
+.producto button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  border: none;
+  background: #6b3e2e;
+  color: #fff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+/* ===== AJUSTE VISUAL LA CATALANA ===== */
+
+/* Tarjetas */
+.prod-card {
+  background: linear-gradient(135deg, #fff, #f6e4cf);
+  border: 1px solid #e2c9a5;
+}
+
+/* Títulos */
+.prod-card h3 {
+  color: #4b2e2e;
+}
+
+/* Precio */
+.prod-card span {
+  color: #8b5a2b;
+  font-size: 1.1rem;
+}
+
+/* Botón agregar */
+.prod-card button {
+  background: linear-gradient(135deg, #c68642, #8b5a2b);
+  box-shadow: 0 6px 15px rgba(139,90,43,0.4);
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.prod-card button:hover {
+  background: linear-gradient(135deg, #8b5a2b, #4b2e2e);
+  transform: translateY(-2px);
+}
+
+/* Carrusel scrollbar */
+.prod-carrusel::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #c68642, #8b5a2b);
+}
+
+/* Títulos generales */
+.prod-titulo,
+.prod-subtitulo {
+  color: #4b2e2e;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+#cards-fijas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+@media (max-width: 768px) {
+  #cards-fijas {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  #cards-fijas {
+    grid-template-columns: 1fr; /* 1 columna en móviles */
+  }
+}

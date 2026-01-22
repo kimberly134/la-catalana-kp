@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Administrador | La Catalana</title>
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+  <header>
+    <h1>Panel de Administrador</h1>
+    <button onclick="cerrarSesion()">Cerrar sesión</button>
+  </header>
+
+  <section class="formulario">
+    <h2>Agregar producto</h2>
+
+    <input type="text" id="nombre" placeholder="Nombre del producto">
+    <input type="number" id="precio" placeholder="Precio">
+    <input type="text" id="imagen" placeholder="Ruta de imagen (img/productos/ejemplo.jpg)">
+
+    <button onclick="agregarProducto()">Agregar</button>
+  </section>
+
+  <section class="productos">
+    <h2>Productos registrados</h2>
+    <div id="listaProductos"></div>
+  </section>
+
+  <script src="js/auth.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

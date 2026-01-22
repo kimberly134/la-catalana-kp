@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Productos | La Catalana</title>
+
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/productos.css">
+  <link rel="stylesheet" href="css/carrusel.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="productos.html">Productos</a>
+  <a href="carrito.html">Carrito</a>
+  <a href="login.html" id="loginLink">Iniciar sesión</a>
+  <a href="#" id="logoutLink" style="display:none;">Cerrar sesión</a>
+</nav>
+
+<script src="js/sesion.js"></script>
+
+<!-- CARRUSEL ADMIN -->
+<section>
+  <h2>Catálogo</h2>
+
+  <div class="carrusel-container">
+    <button class="flecha izquierda" onclick="mover(-1)">&#10094;</button>
+    
+    <div class="carrusel" id="carrusel-admin">
+      <!-- Productos se insertan aquí desde JS -->
+    </div>
+
+    <button class="flecha derecha" onclick="mover(1)">&#10095;</button>
+  </div>
+</section>
+
+<!-- PRODUCTOS FIJOS -->
+<section>
+  <h2>Nuestros Chocolates</h2>
+  <div id="cards-fijas"></div>
+</section>
+
+<script src="js/productos.js"></script>
+
+</body>
+</html>

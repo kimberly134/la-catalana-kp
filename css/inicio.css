@@ -1,0 +1,149 @@
+/* HERO */
+.hero {
+  background: linear-gradient(135deg, #4b2e2e, #8b5a2b, #c68642);
+  color: #fff;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.logo-central {
+  width: 220px; /* MÁS GRANDE */
+  margin-bottom: 25px;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.4));
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  letter-spacing: 1px;
+}
+
+.slogan {
+  font-size: 1.3rem;
+  margin-top: 15px;
+  color: #f5efe6;
+}
+
+/* ANUNCIO */
+.anuncio {
+  background: #f5efe6;
+  padding: 45px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.anuncio-card {
+  background: linear-gradient(135deg, #fff, #f3e0c7);
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 30px 40px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(139,90,43,0.25);
+}
+
+.anuncio-card img {
+  width: 75px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+  padding: 60px 20px;
+  background: #fdf7f0;
+}
+
+.card {
+  background: linear-gradient(135deg, #ffffff, #f6e4cf);
+  width: 320px;
+  padding: 30px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow:
+    0 10px 25px rgba(198,134,66,0.35),
+    inset 0 0 12px rgba(255,255,255,0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* EFECTO "BRILLO" */
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow:
+    0 15px 35px rgba(198,134,66,0.5),
+    inset 0 0 18px rgba(255,255,255,0.9);
+}
+
+.card h3 {
+  margin-bottom: 18px;
+  color: #8b5a2b;
+  font-size: 1.4rem;
+}
+
+.card p {
+  color: #3b2f2f;
+  line-height: 1.6;
+}
+/* =========================
+   ANUNCIO TIPO TARJETA
+========================= */
+
+.anuncio {
+  background-color: #f5efe6;
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.anuncio-tarjeta {
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 30px 45px;
+  border-radius: 18px;
+  max-width: 650px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.anuncio-tarjeta img {
+  width: 90px;
+  height: auto;
+}
+
+.texto-anuncio h3 {
+  color: #8b5a2b;
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+}
+
+.texto-anuncio p {
+  color: #3b2f2f;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+/* Contenedor centrado para login / registro */
+.login-container {
+  max-width: 400px;
+  width: 90%;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive login */
+@media (max-width: 768px) {
+  .login-container {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 20px;
+  }
+}
